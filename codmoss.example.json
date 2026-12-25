@@ -1,0 +1,6 @@
+{
+  "comfyui_root": "D:/apps/ComfyUI-Portable",
+  "qwen_root": "D:/apps/Qwen3-TTS",
+  "qwen_python": "D:/apps/Qwen3-TTS/.venv/Scripts/python.exe",
+  "ffmpeg": "D:/apps/ffmpeg/bin/ffmpeg.exe"
+}

@@ -1,0 +1,9 @@
+{
+  "mode": "design",
+  "text": "夜色渐深。最后一班列车，即将到站。",
+  "voice_description": "沉稳、清晰的中文纪录片旁白",
+  "segments": [
+    {"text": "夜色渐深。", "tone": "轻声", "pause_after_ms": 350},
+    {"text": "最后一班列车，即将到站。", "pace": "稍慢", "emphasis": "即将到站"}
+  ]
+}
